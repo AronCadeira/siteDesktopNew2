@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" id="styleWindows" href="style/styleWindows95.css">
+    <link rel="stylesheet" id="" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Document</title>
+</head>
+<body>
+
+<section id="browser" class="newWindow">
+<header class="windowHeader">
+        <div class="windowInfo">
+            <span class="windowInfoSpan"><img src="img/icon/explorer.png" alt="" class="windowInfoImage">
+            <h3>Browser</h3></span>
+        </div>
+        <div class="windowButtons">
+            <button class="windowButton" id="minimizeButton" onclick="minimizeWindow()"><i class="fa-solid fa-window-minimize"></i></button>
+            <button class="windowButton" id="spaceButton" onclick="reduceBrowser()"><i class="fa-regular fa-window-restore"></i></button>
+            <button class="windowButton" id="exitButton" onclick="exitButton()"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+    </header>
+
+    <main id="browserContent">
+    <div class="gcse-search"></div>
+    </main>
+</section>
+
+<section id="folder" class="newWindow">
+    <header class="windowHeader">
+        <div class="windowInfo">
+            <span class="windowInfoSpan"><img src="img/icon/folder95.png" alt="" class="windowInfoImage">
+            <h3>Folder</h3></span>
+        </div>
+        <div class="windowButtons">
+            <button class="windowButton" id="minimizeButton" onclick="minimizeWindow()"><i class="fa-solid fa-window-minimize"></i></button>
+            <button class="windowButton" id="spaceButton" onclick="reduceFolder()"><i class="fa-regular fa-window-restore"></i></button>
+            <button class="windowButton" id="exitButton" onclick="exitWindow()"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+    </header>
+    <main class="mainFolder">
+        <div class="folderItem">
+            <img src="img/folder.png" alt="" class="imgFolderItem">
+            <h3>pasta1</h3>
+        </div>
+        <div class="folderItem">
+            <img src="img/folder.png" alt="" class="imgFolderItem">
+            <h3>pasta2</h3>
+        </div>
+        <div class="folderItem">
+            <img src="img/folder.png" alt="" class="imgFolderItem">
+            <h3>pasta3</h3>
+        </div>
+    </main>
+</section>
+
+<section id="skypeWindow" class="newWindow">
+    <header class="windowHeader">
+        <div class="windowInfo">
+            <span class="windowInfoSpan"><img src="img/icon/skype.png" alt="" class="windowInfoImage">
+            <h3>Aron Vargas (online) Skype Chat</h3></span>
+        </div>
+        <div class="windowButtons">
+            <button class="windowButton" id="minimizeButton" onclick="minimizeWindow()"><i class="fa-solid fa-window-minimize"></i></button>
+            <button class="windowButton" id="spaceButton" onclick="reduceFolder()"><i class="fa-regular fa-window-restore"></i></button>
+            <button class="windowButton" id="exitButton" onclick="exitWindow()"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+    </header>
+    <main class="skypeContent">
+        <section id="skypeHeader">
+            <div class="skypeHeaderItem"><i class="fa-solid fa-plus"></i>Add</div>
+            <div class="skypeHeaderItem"><i class="fa-solid fa-book-open"></i>About</div>
+            <div class="skypeHeaderItem"><i class="fa-solid fa-gear"></i>Options</div>
+            <div class="skypeHeaderItem"><i class="fa-solid fa-user"></i>Profile</div>    
+        </section>
+
+        <section class="skypeMain">
+            <div id="skypeMainLeft">
+                <h2>Contatos</h2>
+                <ul id="contatosList">
+                    <li>User1</li>
+                    <li>User1</li>
+                    <li>User1</li>
+                    <li>User1</li>
+                    <li>User1</li>
+                </ul>
+            </div>
+            <div id="skypeMainRight">
+                <h2>Chat</h2>
+            </div>
+        </section>
+    </main>
+</section>
+
+<section id="serverWindow" class="newWindow">
+    <button onclick="trocarTema('styleWindows95')">Windows 95</button>
+    <button onclick="trocarTema('styleWindows7')">Windows 7</button>
+</section>
+
+<main id="desktopContent">
+    <section class="desktopContentRow">
+            <div class="desktopContentItem" id="csgo">
+            <img src="img/icon/.png" alt="" class="contentItemImg">
+            <h3 class="desktopContentItem">My computer</h3>
+            </div>
+        <div class="desktopContentItem" id="skype" onclick="takeId(this)">
+            <img src="img/icon/skype.png" alt="" class="contentItemImg">
+            <h3 class="desktopContentItem">Skype</h3>
+        </div>
+        <div class="desktopContentItem" id="curseforge">
+            <img src="img/icon/curseforge.png" alt="" class="contentItemImg">
+            <h3 class="desktopContentItem">CurseForge</h3>
+        </div>
+    </section>
+</main>
+
+<footer id="desktopFooter">
+    <section id="desktopFooterApps">
+        <div class="desktopFooterItem" id="server" onclick="takeId(this)">
+            <img src="img/icon/userKey.png" alt="" class="footerItemImage"> <h3>Start</h3>
+        </div>
+        <div class="desktopFooterItem" id="folder" onclick="takeId(this)">
+            <img src="img/icon/folder95.png" alt="" class="footerItemImage"> <h3>Folder</h3>
+        </div>
+        <div class="desktopFooterItem" id="explorer" onclick="takeId(this)">
+            <img src="img/icon/explorer95.png" alt="" class="footerItemImage"> <h3>Explorer</h3>
+        </div>
+    </section>
+
+    <section id="desktopFooterInfos">
+        <div class="desktopFooterItem"><div id="relogio"></div></div>
+    </section>
+</footer>
+
+<script async src="https://cse.google.com/cse.js?cx=134692102cf0a43d7"></script>
+<script src="js/dragWindow.js"></script>
+<script src="js/code.js"></script>
+</body>
+</html>

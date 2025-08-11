@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Google Sans Code", monospace;
+    font-weight: 400;
+}
+
+.windowHeader{
+    width: 100%;
+    height: 50px;
+    background:linear-gradient(to bottom, rgb(72, 119, 227), rgb(36, 65, 229));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px 0 30px;
+    &:hover{
+        cursor: pointer;
+    }
+}
+
+.windowInfoSpan{
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+.windowButtons{
+    display: flex;
+    gap: 1px;
+}
+.windowButton{
+    width: 40px;
+    height: 40px;
+    border: solid 2px white;
+    color: white;
+    border-radius: 5px;
+    background:linear-gradient(to bottom, rgb(3, 64, 208), rgb(63, 94, 196));
+}
+
+#exitButton{
+    background:linear-gradient(to bottom, rgb(236, 19, 19), rgb(226, 4, 4)); 
+}

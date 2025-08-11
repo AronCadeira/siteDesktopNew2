@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "VT323", monospace;
+    font-weight: 400;
+}
+
+
+.windowHeader{
+    width: 100%;
+    height: 50px;
+    background-color: grey;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px 0 30px;
+    &:hover{
+        cursor: pointer;
+    }
+}
+
+.windowInfoSpan{
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+.windowButtons{
+    display: flex;
+    gap: 1px;
+}
+.windowButton{
+    width: 40px;
+    height: 40px;
+    background-color: rgb(165, 165, 165);
+    border-top: 3px solid rgb(240, 240, 240);
+    border-left: 3px solid rgb(240, 240, 240);
+    border-right: 3px solid rgb(78, 78, 78);
+    border-bottom: 3px solid rgb(78, 78, 78);
+&:hover{
+    background-color: rgb(223, 223, 223);
+    cursor: pointer;
+    border-bottom: 3px solid rgb(240, 240, 240);
+    border-right: 3px solid rgb(240, 240, 240);
+    border-left: 3px solid rgb(78, 78, 78);
+    border-top: 3px solid rgb(78, 78, 78);
+}
+}

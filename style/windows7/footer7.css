@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Google Sans Code", monospace;
+    font-weight: 400;
+}
+
+#desktopFooter{
+    position: fixed;
+    bottom: 0;
+    width: 100vw;
+    height: 9vh;
+    background-color: gray;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    align-items: center;
+    background: linear-gradient(to bottom, rgba(73, 108, 233, 0.648), rgba(1, 41, 161, 0.654));  
+}
+
+#desktopFooterApps{
+    display: flex;
+    gap: 10%;
+}
+
+.desktopFooterItem{
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 50%;
+    background:linear-gradient(to bottom, rgba(102, 131, 234, 0.46), rgba(3, 56, 214, 0.38));
+    padding: 8px;
+&:hover{
+        background:linear-gradient(to bottom, rgba(102, 131, 234, 0.871), rgba(3, 56, 214, 0.825));
+        cursor: pointer;
+}   
+}
+
+#relogio {
+  color: white;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
